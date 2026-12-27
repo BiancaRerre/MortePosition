@@ -1,0 +1,10 @@
+name: MortePosition
+version: 1.0.0
+main: re.bia.morteposition.MortePositionPlugin
+api-version: '1.21'
+author: Bianca
+description: Mostra pra quem morreu a coordenada, data e hora da morte, e salva um log de mortes com a causa.
+commands:
+  morte:
+    description: Mostra de novo a coordenada, data e hora da sua última morte.
+    usage: /morte
